@@ -9,10 +9,10 @@ export default function Projects() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
             <p className="eyebrow">02 · Selected work</p>
-            <h2 className="section-title">Projects built around outcomes.</h2>
+            <h2 className="section-title">Building AI, Data & Technology That Matter.</h2>
           </div>
           <a
-            href="https://github.com/sk-singh123?tab=repositories"
+            href="https://github.com/RRK-007-2002?tab=repositories"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex w-fit items-center gap-2 text-sm font-semibold text-white transition hover:text-[#57e6b1]"
@@ -31,7 +31,7 @@ export default function Projects() {
                     alt={`${project.title} project preview`}
                     fill
                     sizes="(max-width: 1024px) 100vw, 46vw"
-                    className="object-cover object-center transition duration-700 group-hover:scale-[1.035]"
+                    className="object-contain object-center p-4"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#070b12]/70 via-transparent to-transparent" />
                   <span className="absolute left-5 top-5 rounded-full border border-white/15 bg-[#070b12]/80 px-3 py-1.5 font-mono text-xs text-[#57e6b1] backdrop-blur">

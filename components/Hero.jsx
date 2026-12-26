@@ -11,12 +11,12 @@ export default function Hero() {
         <div>
           <div className="mb-8 flex items-center gap-3">
             <span className="h-2.5 w-2.5 rounded-full bg-[#57e6b1] shadow-[0_0_18px_#57e6b1]" />
-            <span className="eyebrow">Applied AI · Quantitative research · ML systems</span>
+            <span className="eyebrow">Applied AI · NLP & Deep Learning · Data Science and Analytics</span>
           </div>
 
           <h1 className="max-w-4xl text-[clamp(3.4rem,9vw,7.8rem)] font-semibold leading-[0.84] tracking-[-0.075em] text-white">
-            Research rigor.
-            <span className="accent-text block">Systems that ship.</span>
+            Research-driven thinking.
+            <span className="accent-text block"> Production-ready solutions.</span>
           </h1>
 
           <div className="mt-9 grid gap-8 border-l border-white/15 pl-6 md:grid-cols-[1fr_auto] md:items-end md:pl-8">
@@ -55,8 +55,8 @@ export default function Hero() {
           <div className="glass-card relative overflow-hidden rounded-[2rem] p-3">
             <div className="relative aspect-[4/5] overflow-hidden rounded-[1.45rem] bg-[#101827]">
               <Image
-                src="/shubham1.png"
-                alt="Shubham Kumar Singh"
+                src="/Rrk.jpg"
+                alt="Ravi Raushan Kumar"
                 fill
                 priority
                 sizes="(max-width: 1024px) 90vw, 36vw"

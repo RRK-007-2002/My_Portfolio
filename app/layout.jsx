@@ -3,20 +3,20 @@ import { Geist, Geist_Mono } from "next/font/google";
 
 export const metadata = {
   title: {
-    default: "Shubham Kumar Singh · Data Scientist & ML Engineer",
-    template: "%s · Shubham Kumar Singh",
+    default: "Ravi Raushan Kumar · Data Scientist & ML Engineer",
+    template: "%s · Ravi Raushan Kumar",
   },
   description:
-    "Portfolio of Shubham Kumar Singh—applied AI researcher and ML engineer working across agentic systems, forecasting, NLP, quantitative finance, and MLOps.",
+    "Portfolio of Ravi Raushan Kumar—applied AI researcher and ML engineer working across agentic systems, forecasting, NLP, quantitative finance, and MLOps.",
   keywords: [
-    "Shubham Kumar Singh",
+    "Ravi Raushan Kumar",
     "data scientist",
     "machine learning engineer",
     "AI portfolio",
     "MLOps",
   ],
-  authors: [{ name: "Shubham Kumar Singh" }],
-  creator: "Shubham Kumar Singh",
+  authors: [{ name: "Ravi Raushan Kumar" }],
+  creator: "Ravi Raushan Kumar",
   robots: { index: true, follow: true },
 };
 
@@ -33,12 +33,13 @@ const geistMono = Geist_Mono({
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
-    </html>
+  <html lang="en">
+    <body
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+    >
+    {children}
+    </body>
+  </html>
   );
 }

@@ -1,20 +1,20 @@
 export const personalInfo = {
-  name: "Shubham Kumar Singh",
-  shortName: "Shubham",
-  role: "Applied AI Researcher & ML Engineer",
-  email: "shubhams.msdsm03@iimamritsar.ac.in",
-  github: "https://github.com/sk-singh123",
-  linkedin: "https://www.linkedin.com/in/shubham-kumar-singh-45b3411b4",
+  name: "Ravi Raushan Kumar",
+  shortName: "RRK",
+  role: "NLP Researcher & AI/ML Engineer",
+  email: "bhrraviraushankumar@gmail.com",
+  github: "https://github.com/RRK-007-2002",
+  linkedin: "https://www.linkedin.com/in/ravi-raushan-kumar-6202507390rrk/",
   location: "India",
-  resume: "/Shubham_Kumar_Singh_Resume.pdf",
+  resume: "https://drive.google.com/file/d/1JUKRfvYeTGj_Jy0th7y812z2hoshV5ez/view?usp=sharing",
   summary:
-    "I develop research-grounded AI systems across forecasting, agentic workflows, NLP, and quantitative finance—with an emphasis on reproducibility, evaluation, and deployment.",
+    "I build research-grounded AI systems in NLP, computer vision and Generative AI, with a focus on careful evaluation and real-world deployment.",
 };
 
 export const stats = [
-  { label: "Fewer database queries", value: "98%" },
-  { label: "Day-1 forecast R²", value: "0.8185" },
-  { label: "Sentiment accuracy", value: "88%" },
+  // { label: "Fewer database queries", value: "98%" },
+  // { label: "Day-1 forecast R²", value: "0.8185" },
+  // { label: "Sentiment accuracy", value: "88%" },
 ];
 
 export const skillGroups = [
@@ -42,141 +42,205 @@ export const skillGroups = [
 
 export const projects = [
   {
-    title: "Agentic AI Stock Selection",
-    kicker: "Forecasting, portfolio optimization, and source-backed financial reasoning",
+    title: "RRK Voice Bot",
+    kicker: "AI-powered voice and text assistant with agentic workflows and RAG",
     description:
-      "An eight-node LangGraph system coordinating seven forecasting models, a leakage-safe walk-forward backtester, and a RAG financial explainer.",
-    category: "Agentic AI + Quant",
-    techStack: ["Python", "LangGraph", "PyTorch", "TimescaleDB", "Qdrant", "Ollama", "Docker"],
+      "Built an AI-powered conversational assistant using GPT-4o Mini and LangGraph, enabling voice and text interactions through agentic workflows, tool integration, and context-aware responses.",
+    category: "Generative AI + Agentic AI",
+    techStack: [
+      "Python",
+      "GPT-4o Mini",
+      "LangGraph",
+      "LangChain",
+      "ChromaDB",
+      "OpenAI Embeddings",
+      "Whisper",
+      "FastAPI",
+    ],
     highlights: [
-      "Reduced database queries from 105 to 2",
-      "Four mean-variance investment strategies",
-      "Runs within an 8 GB GPU memory limit",
+      "Implemented LangGraph-based ReAct agent workflows and tool integration",
+      "Built RAG pipelines using embeddings and ChromaDB",
+      "Integrated Whisper for speech-to-text and text-to-speech for voice interaction",
+      "Deployed FastAPI backend on Render",
     ],
     detail:
-      "Includes transaction costs, statistical validation, source-backed explanations, automated tests, and a GitHub Actions delivery pipeline.",
-    github: "https://github.com/sk-singh123",
-    image: "/agentic-finance.png",
+      "Developed an end-to-end conversational AI system combining LLMs, agentic orchestration, vector-based document retrieval, and speech processing to support interactive voice and text conversations.",
+    github: "https://github.com/RRK-007-2002",
+    image: "/Voice_bot.jpg",
   },
   {
-    title: "Influencer Insights",
-    kicker: "Real-time YouTube comment intelligence with a production ML pipeline",
+    title: "Biomedical Image Classification Using Deep CNN",
+    kicker: "Medical image classification using transfer learning and DenseNet169",
     description:
-      "A Chrome extension and Flask backend that converts YouTube comments into sentiment, topic, spam, and word-cloud insights in real time.",
-    category: "NLP + MLOps",
-    techStack: ["Python", "Flask", "AWS EC2", "Docker", "MLflow", "DVC"],
+      "Developed a deep learning-based biomedical image classification system using DenseNet169 and transfer learning to classify 48,000+ biomedical images with strong predictive performance.",
+    category: "Deep Learning + Computer Vision",
+    techStack: [
+      "Python",
+      "PyTorch",
+      "DenseNet169",
+      "CNN",
+      "Transfer Learning",
+      "Data Augmentation",
+      "Scikit-learn",
+    ],
     highlights: [
-      "88% sentiment classification accuracy",
-      "AWS Auto Scaling and CodeDeploy",
-      "Versioned training and automated testing",
+      "Achieved 99% F1-score on 48,000+ biomedical images",
+      "Outperformed ResNet50 and VGG16 by 5% F1-score",
+      "Applied stratified sampling and data augmentation",
+      "Improved generalization using dropout and early stopping",
+      "Performed confusion-matrix-based error analysis",
+    ],
+    
+    github: "https://github.com/RRK-007-2002",
+    image: "/Biomedical_Forgery.png",
+  },
+  {
+    title: "Credit Card Fraud Detection Using Machine Learning",
+    kicker: "Imbalanced classification with ensemble learning and an interactive dashboard",
+    category: "Machine Learning + FinTech",
+    techStack: [
+      "Python",
+      "Scikit-learn",
+      "XGBoost",
+      "Random Forest",
+      "SMOTE",
+      "GridSearchCV",
+      "Streamlit",
+      "Pandas",
+      "NumPy",
+    ],
+    highlights: [
+      "Achieved 96% ROC-AUC",
+      "Achieved 91% precision, 88% recall, and 89% F1-score",
+      "Handled class imbalance using SMOTE",
+      "Optimized models using GridSearchCV and cross-validation",
+      "Built an interactive Streamlit dashboard with confusion matrices and ROC curves",
     ],
     detail:
-      "REST APIs serve four AI-driven insights, while DVC, MLflow, and GitHub Actions provide reproducible training, tracking, testing, and deployment.",
-    github: "https://github.com/sk-singh123",
-    image: "/project1.png",
+      "Automated preprocessing using Scikit-learn Pipelines and ColumnTransformer, applied SMOTE for class imbalance, and performed model optimization and evaluation. Developed a Streamlit dashboard for visualizing classification performance.",
+    github: "https://github.com/RRK-007-2002",
+    image: "/Credit_Card.png",
   },
 ];
-
 export const research = {
   title: "TriFusion-X",
-  subtitle: "A Multimodal Framework for Robust AI-Generated Text Detection",
-  status: "Accepted · IEEE 2026 Conference",
+  subtitle:
+    "A Multimodal Framework for Robust AI-Generated Text Detection Using Statistical, Semantic, and Stylometric Signals",
+  status: "Presented at the ANRF-Sponsored 14th International Conference on Intelligent Systems and Embedded Design (ISED)",
   abstract:
-    "A hybrid framework combining semantic, statistical, and stylometric signals to distinguish AI-generated text from human-written text.",
-  methods: ["Semantic representations", "Statistical signals", "Stylometric features", "Multimodal fusion"],
+    "Proposed a multimodal machine learning framework for distinguishing AI-generated text from human-written text by integrating BERT-based semantic embeddings, GPT-2 perplexity scores, and stylometric features. Evaluated cross-domain generalization using MAGE and HC3 datasets, with feature selection and MLP-based classification to improve detection robustness.",
+  methods: [
+    "BERT-based Semantic Embeddings",
+    "GPT-2 Perplexity Analysis",
+    "Stylometric Feature Extraction",
+    "Feature Selection using Random Forest",
+    "Multilayer Perceptron (MLP)",
+    "Cross-Domain Evaluation",
+  ],
 };
 
 export const experience = [
   {
-    company: "Aarushi Infotech",
-    role: "AI Engineering Intern · Enterprise MCP Server for TallyPrime",
+    company: "CMS",
+    role: "AI & Robotics Instructor",
     location: "India",
-    period: "May 2026 — Jul 2026",
+    period: "Oct 2026 — Present",
     description:
-      "Built an MCP-based enterprise AI assistant for natural-language interaction with TallyPrime across finance and operations workflows.",
+      "Delivering practical, project-based learning experiences in Artificial Intelligence, Robotics, and Programming, helping students develop computational thinking and problem-solving skills.",
     achievements: [
-      "Supported 15+ enterprise tools across 20+ core modules",
-      "Built intent parsing, query planning, XML generation, and response pipelines",
-      "Added RBAC, audit logs, multi-company support, and automated Excel/PDF reports",
+      "Conduct hands-on AI, robotics, and coding sessions for students",
+      "Design practical learning activities using robotics kits and programming concepts",
+      "Mentor students in building projects and understanding real-world applications of technology",
     ],
   },
   {
-    company: "ISRO · Space Applications Centre",
-    role: "Research Intern · Deep Learning Forecasting",
-    location: "Ahmedabad, India",
-    period: "May 2025 — Jul 2025",
+    company: "Bluestock Fintech",
+    role: "Data Analyst Intern",
+    location: "Remote, India",
+    period: "Aug 2026 — Oct 2026",
     description:
-      "Developed a ConvLSTM encoder-decoder for spatiotemporal forecasting across 1,492 days of chlorophyll observations on a 48×48 geospatial grid.",
+      "Working on mutual fund analytics by collecting, cleaning, processing, and analyzing financial datasets to generate actionable insights and interactive dashboards.",
     achievements: [
-      "Forecast 15 future frames using sequence-to-sequence learning",
-      "Reached Day-1 R² of 0.8185 and average R² of 0.5157",
-      "Visualized predictions to validate temporal and spatial consistency",
+      "Processed 100+ financial datasets covering mutual fund schemes, NAV history, and transactions",
+      "Built Python-based data preprocessing workflows, reducing manual preprocessing efforts by approximately 50%",
+      "Developed financial performance metrics including CAGR, Sharpe Ratio, Volatility, Alpha, Beta, VaR, and CVaR",
+      "Worked with SQLite, Python, Pandas, and Power BI to support financial analysis and reporting",
     ],
   },
   {
-    company: "Delhi Police · Remote",
-    role: "Statistical Modeling Intern",
-    location: "Remote",
-    period: "Aug 2025 — Nov 2025",
+    company: "InAmigos Foundation",
+    role: "AI Data Analyst Intern",
+    location: "Remote, India",
+    period: "Oct 2026 — Nov 2026",
     description:
-      "Studied the effect of sample size on inference and reliability by comparing identical PLS-SEM models in SmartPLS.",
+      "Developed Python-based data processing workflows and performed exploratory analysis to transform raw datasets into structured, reliable, and meaningful insights.",
     achievements: [
-      "Compared datasets of 28,000 and 2,800 observations",
-      "Analyzed confidence intervals, effect sizes, and predictive metrics",
+      "Developed automated Python pipelines to process and validate 100+ CSV files",
+      "Implemented missing-value checks, data cleaning, validation, and exception logging",
+      "Generated cleaned datasets and flagged records for improved data quality and reliability",
+      "Analyzed school enrollment data across 36 states and union territories to study gender-based enrollment patterns",
     ],
   },
 ];
 
 export const education = [
+ 
   {
-    institution: "IIM Amritsar & IIT Ropar",
-    degree: "M.Sc. Data Science & Management",
-    score: "8.71 CGPA",
-    startYear: "2025",
-    endYear: "2027",
-    description: "Integrated training in data science, machine learning, quantitative methods, and management.",
-  },
-  {
-    institution: "IIT (ISM) Dhanbad",
+    institution: "IIT (ISM), Dhanbad",
     degree: "M.Sc. Mathematics & Computing",
-    score: "8.04 CGPA",
+    score: "7.49 CGPA",
     startYear: "2024",
-    endYear: "2025",
-    description: "Advanced mathematics, numerical computing, optimization, algorithms, and statistical foundations.",
+    endYear: "2026",
+    description: "Built a strong foundation in mathematics, statistics, programming, and data science, with a focus on applied AI and machine learning.",
   },
   {
-    institution: "Calcutta University",
+    institution: "Magadh University, BodhGaya",
     degree: "B.Sc. Mathematics Honours",
-    score: "7.5 CGPA",
-    startYear: "2020",
-    endYear: "2023",
+    score: "70.75%",
+    startYear: "2019",
+    endYear: "2022",
     description: "A rigorous foundation in pure and applied mathematics.",
   },
+  {
+    institution: "L.A Garden High School, Ranchi",
+    degree: "Senior Secondary (Class 12)",
+    score: "75.20%",
+    startYear: "2017",
+    endYear: "2019",
+    description: "Completed senior secondary education with a focus on science and mathematics.",
+  }
 ];
 
 export const achievements = [
   {
-    label: "Case competition",
-    title: "3rd Prize · BigBasket GTM Case Competition",
+    label: "Research & Publication",
+    title: "Research Paper Presented · 14th ISED 2026",
     description:
-      "Developed a data-driven go-to-market strategy for a ₹500 crore, 18-month investment mandate across growth, retention, and profitability.",
+      "Presented the research paper “TriFusion-X: A Multimodal Framework for Robust AI-Generated Text Detection Using Statistical, Semantic, and Stylometric Signals” at the 14th ISED 2026, organized by the Department of CSE, NIT Warangal, and sponsored by ANRF, Government of India (18–20 December 2026).",
   },
   {
-    label: "Quantitative finance",
-    title: "FinCom · IIT Ropar",
-    description:
-      "Collaborated with AQUA on a three-month research project evaluating financial strategies and investment approaches.",
+    label: "Competitive Exams",
+    title: (
+      <>
+        GATE(DA) Qualified
+        <br />
+        AIR 399 in IIT JAM
+      </>
+    ),
+    description:"Qualified GATE (DA) in 2027 and secured All India Rank 399 in IIT JAM 2024."
   },
+
+ 
   {
-    label: "Teaching & outreach",
-    title: "Pehchaan Ek Safar · Karma Jyoti",
+    label: "Sports & wellness",
+    title: "Yoga Competition Winner · IIT (ISM) Dhanbad",
     description:
-      "Mentored underprivileged students as a subject expert and contributed to school outreach and community engagement.",
+      "Won a yoga competition at the institute and volunteered for Yoga Day.",
   },
 ];
-
 export const certifications = [
-  "DSMP 2 · CampusX",
-  "Agentic AI Bootcamp · LangGraph & LangChain",
-  "Data Science, Machine Learning, Deep Learning & NLP Bootcamp",
+"Oracle · Agentic AI Certificate",
+"Google AI Essentials Specialization · Google",
+"Neural Networks and Deep Learning · DeepLearning.AI",
+"Newton School: Advanced SQL Workshop",
 ];
