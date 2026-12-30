@@ -20,7 +20,7 @@ export default function Contact() {
             </div>
 
             <a
-              href={`mailto:${personalInfo.email}?subject=Hello%20Shubham`}
+              href={`mailto:${personalInfo.email}?subject=Hello%20Ravi`}
               className="inline-flex w-fit items-center gap-3 rounded-full bg-[#57e6b1] px-6 py-4 text-sm font-bold text-[#04110c] transition hover:-translate-y-0.5 hover:bg-[#7bf0c5]"
             >
               Start a conversation <ArrowUpRight size={18} aria-hidden="true" />
@@ -39,7 +39,7 @@ export default function Contact() {
                 href={href}
                 target={["Email", "Resume"].includes(label) ? undefined : "_blank"}
                 rel={["Email", "Resume"].includes(label) ? undefined : "noopener noreferrer"}
-                download={label === "Resume" ? "Shubham_Kumar_Singh_Resume.pdf" : undefined}
+                download={label === "Resume" ? "Ravi_Raushan_Kumar_Resume.pdf" : undefined}
                 className="inline-flex items-center gap-2 rounded-full border border-white/10 px-4 py-2.5 text-sm text-slate-300 transition hover:border-white/25 hover:text-white"
               >
                 <Icon size={16} aria-hidden="true" /> {label}

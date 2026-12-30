@@ -3,15 +3,20 @@
 @tailwind utilities;
 
 :root {
-  --ink: #181a20;
+  color-scheme: dark;
+  --ink: #d8dce5;
   --muted: #98a6bd;
-  --surface: #111827;
-  --surface-strong: #172033;
-  --line: rgba(39, 49, 63, 0.16);
-  --accent: #57e6b1;
-  --accent-2: #73b7ff;
-  --background: #e5ecf8;
-}
+  --surface: #5684e9;
+  --surface-strong: #608be8;
+  --line: rgba(206, 213, 223, 0.16);
+  --accent: #1ebf84;
+  --accent-2: #3390f4;
+  /* --background: #e5ecf8; */
+  --background: #070b12;
+  --foreground: #f8fafc;
+  
+
+}  
 
 * {
   box-sizing: border-box;

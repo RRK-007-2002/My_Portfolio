@@ -1,12 +1,12 @@
 export const personalInfo = {
   name: "Ravi Raushan Kumar",
-  shortName: "RRK",
+  shortName: "",
   role: "NLP Researcher & AI/ML Engineer",
-  email: "bhrraviraushankumar@gmail.com",
+  email: "raviraushankr45@gmail.com",
   github: "https://github.com/RRK-007-2002",
   linkedin: "https://www.linkedin.com/in/ravi-raushan-kumar-6202507390rrk/",
   location: "India",
-  resume: "https://drive.google.com/file/d/1JUKRfvYeTGj_Jy0th7y812z2hoshV5ez/view?usp=sharing",
+  resume: "/Ravi_Raushan_Kumar_Resume.pdf",
   summary:
     "I build research-grounded AI systems in NLP, computer vision and Generative AI, with a focus on careful evaluation and real-world deployment.",
 };
@@ -194,20 +194,20 @@ export const education = [
     description: "Built a strong foundation in mathematics, statistics, programming, and data science, with a focus on applied AI and machine learning.",
   },
   {
-    institution: "Magadh University, BodhGaya",
-    degree: "B.Sc. Mathematics Honours",
+    institution: "Magadh University, Bodh Gaya",
+    degree: "B.Sc. (Honours) in Mathematics",
     score: "70.75%",
     startYear: "2019",
     endYear: "2022",
-    description: "A rigorous foundation in pure and applied mathematics.",
+    description: "Developed a strong foundation in pure and applied mathematics, logical reasoning and analytical problem-solving.",
   },
   {
-    institution: "L.A Garden High School, Ranchi",
-    degree: "Senior Secondary (Class 12)",
+    institution: "L.A. Garden High School, Ranchi",
+    degree: "Senior Secondary (Class XII)",
     score: "75.20%",
     startYear: "2017",
     endYear: "2019",
-    description: "Completed senior secondary education with a focus on science and mathematics.",
+    description: "Completed senior secondary studies in science and mathematics, building a base for higher education.",
   }
 ];
 

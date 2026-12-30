@@ -18,10 +18,10 @@ export default function Education() {
                 <span className="font-mono text-xs text-[#57e6b1]">{item.startYear}—{item.endYear}</span>
                 <span className="font-mono text-xs text-slate-600">0{index + 1}</span>
               </div>
-              <div className="mt-auto pt-12">
-                <h3 className="text-2xl font-semibold tracking-tight text-white">{item.degree}</h3>
+              <div className="mt-16">
+                <h3 className="text-2xl font-semibold tracking-tight text-white md:min-h-20">{item.degree}</h3>
                 <p className="mt-2 font-medium text-[#73b7ff]">{item.institution}</p>
-                <p className="mt-5 text-sm leading-6 text-slate-400">{item.description}</p>
+                <p className="mt-5 text-sm leading-6 text-slate-400 md:min-h-[4.5rem]">{item.description}</p>
                 <p className="mt-5 flex items-center gap-2 text-xs font-semibold text-slate-300"><Award size={13} className="text-[#57e6b1]" aria-hidden="true" />{item.score}</p>
               </div>
             </article>

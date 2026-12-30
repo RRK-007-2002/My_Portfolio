@@ -30,7 +30,7 @@ export default function About() {
 
           <div>
             <p className="max-w-3xl text-xl leading-9 text-slate-300 md:text-2xl md:leading-10">
-              I work at the intersection of applied AI, statistical research, and business decision-making. My work spans peer-reviewed research, forecasting at ISRO, enterprise AI tooling, and quantitative finance systems.
+              I work at the intersection of applied AI, research and data-driven decision-making. My work spans an accepted research paper, AI-generated text detection, biomedical image classification, RAG-based voice assistants, mutual fund analytics, and teaching AI and Robotics.
             </p>
 
             <div className="mt-12 grid gap-4 md:grid-cols-3">

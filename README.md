@@ -39,4 +39,4 @@ Run `npm run lint` and `npm run build`.
 Import your repository into Vercel and click **Deploy**. Every later push to `main` updates the site.
 
 ## Credits
-Adapted from a portfolio template by [sk-singh123](https://github.com/sk-singh123).
+Taken from my friend Shubham Kumar Singh’s portfolio template (GitHub code).

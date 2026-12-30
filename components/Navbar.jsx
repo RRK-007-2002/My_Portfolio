@@ -42,7 +42,7 @@ export default function Navbar() {
           aria-label="Go to the top of the page"
         >
           <span className="grid h-10 w-10 place-items-center rounded-full border border-[#57e6b1]/40 bg-[#57e6b1]/10 font-mono text-sm font-bold text-[#57e6b1]">
-            SK
+            RRK
           </span>
           <span className="hidden text-sm font-semibold text-white sm:block">{personalInfo.shortName}</span>
         </button>
@@ -60,7 +60,7 @@ export default function Navbar() {
           ))}
           <a
             href={personalInfo.resume}
-            download="Shubham_Kumar_Singh_Resume.pdf"
+            download="Ravi_Raushan_Kumar_Resume.pdf"
             className="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm font-semibold text-white transition hover:border-[#57e6b1]/60 hover:bg-[#57e6b1]/10"
           >
             <FileDown size={16} aria-hidden="true" />
